@@ -8043,7 +8043,7 @@ public class Mail.MessageContent : Object {
         try {
             return convert ((string) data, data.length, "UTF-8", charset);
         } catch (Error e) {
-            return (string) data;
+            return ((string) data).make_valid (data.length);
         }
     }
 
